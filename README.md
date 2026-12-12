@@ -1,4 +1,9 @@
 
+
+<p align="center">
+  <img src="./cover.png" width="650" alt="Soheil Linux">
+</p>
+
 # 🐧 Soheil Linux
 
 **An independent educational Linux distribution built from source.**
