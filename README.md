@@ -69,3 +69,10 @@ Special thanks to the Linux From Scratch and open-source communities.
 ---
 
 **Soheil Linux — Built from Source.**
+
+## 📚 Documentation
+
+A Persian educational guide covering the development
+of Soheil Linux, from the LFS base system to the XFCE desktop.
+
+[Download Persian Documentation (PDF)](./Soheil-Linux-Documentation-FA.pdf)
